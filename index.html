@@ -94,6 +94,7 @@
             border-radius: 30px;
             box-shadow: 0 30px 80px rgba(0, 0, 0, 0.3);
             max-width: 600px;
+            width: 90%;
             text-align: center;
             animation: fadeInScale 1.5s ease;
         }
@@ -152,10 +153,11 @@
         .memory-box {
             background: rgba(255, 255, 255, 0.95);
             backdrop-filter: blur(10px);
-            padding: 60px 40px;
+            padding: 40px 25px;
             border-radius: 30px;
             box-shadow: 0 30px 80px rgba(0, 0, 0, 0.3);
             max-width: 700px;
+            width: 90%;
             text-align: center;
         }
 
@@ -335,11 +337,14 @@
         #scene6 {
             background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
             overflow-y: auto;
+            align-items: flex-start;
+            justify-content: center;
         }
 
         .reasons-container {
             max-width: 900px;
-            padding: 60px 40px;
+            width: 90%;
+            padding: 60px 20px;
             text-align: center;
         }
 
@@ -394,6 +399,7 @@
             border-radius: 30px;
             box-shadow: 0 30px 80px rgba(0, 0, 0, 0.3);
             max-width: 600px;
+            width: 90%;
             text-align: center;
         }
 
@@ -470,6 +476,7 @@
             border-radius: 30px;
             box-shadow: 0 30px 80px rgba(0, 0, 0, 0.3);
             max-width: 700px;
+            width: 90%;
             text-align: center;
         }
 
@@ -567,6 +574,57 @@
             color: #999;
             margin-top: 20px;
             font-style: italic;
+        }
+
+        /* === MOBILE RESPONSIVE === */
+        @media (max-width: 600px) {
+            .welcome-text { font-size: 1.8em; }
+            .heart { font-size: 2.8em; }
+            .subtitle { font-size: 1em; }
+            .start-btn { padding: 15px 35px; font-size: 1.1em; }
+
+            .welcome-box, .memory-box, .question-box, .celebration-container {
+                padding: 30px 20px;
+                border-radius: 20px;
+            }
+
+            .memory-title { font-size: 1.4em; }
+            .memory-item { padding: 20px 15px; }
+            .memory-item h3 { font-size: 1.1em; }
+            .memory-item p { font-size: 0.95em; }
+
+            .polaroid { margin-bottom: 15px; }
+            .polaroid-img { height: 180px; font-size: 2.5em; }
+            .memory-text { font-size: 1em; }
+
+            #interactiveHeart { font-size: 80px; }
+            .instruction { font-size: 1.1em; margin-bottom: 25px; }
+            .heart-counter { font-size: 1.4em; }
+
+            #maze {
+                grid-template-columns: repeat(7, 40px);
+                gap: 3px;
+            }
+            .maze-cell { width: 40px; height: 40px; font-size: 1.3em; border-radius: 6px; }
+            .maze-title { font-size: 1.3em; }
+
+            .reasons-title { font-size: 1.6em; margin-bottom: 25px; }
+            .reason-card { padding: 20px 15px; }
+            .reason-card h3 { font-size: 1.1em; }
+
+            .question-title { font-size: 1.6em; }
+            .question-text { font-size: 1.1em; }
+            .ring { font-size: 60px; }
+            .answer-btns { flex-direction: column; align-items: center; gap: 15px; }
+            .yes-btn { padding: 15px 40px; font-size: 1.2em; }
+            .no-btn { padding: 10px 25px; font-size: 0.9em; }
+
+            .celebration-text { font-size: 2em; }
+            .final-message { font-size: 1.1em; }
+
+            .next-btn { padding: 12px 30px; font-size: 1em; }
+
+            #musicToggle { padding: 10px 14px; font-size: 1em; top: 10px; right: 10px; }
         }
     </style>
 </head>
